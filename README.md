@@ -26,7 +26,7 @@ tracking.
 ## 📁 Structure
 
 ```
-mathematics-for-data-science/
+mathematics_for_data_science/
 ├── README.md  ROADMAP.md  PROGRESS.md  PROBLEM_TRACKER.md  AUDIT.md
 ├── requirements.txt
 ├── Projets_M104/            course projects: hypothesis testing (9 teams) + lecture decks
@@ -68,7 +68,7 @@ The solutions need only **NumPy** and **Pandas** (SciPy is used for optional cro
 
 ## Related repositories
 
-- [big-data-engineering](https://github.com/CMC-CaSa/big-data-engineering): Hadoop, PySpark, Kafka and Flink
-- [llm-engineering-projects](https://github.com/CMC-CaSa/llm-engineering-projects): LoRA fine-tuning, RAG and Langflow
-- [nlp-applications](https://github.com/CMC-CaSa/nlp-applications): chatbots, resume screening and sentiment analysis
-- [data-science-labs](https://github.com/CMC-CaSa/data-science-labs): statistics, data analysis and deep learning labs
+- [big_data_engineering](https://github.com/CMC-CaSa/big_data_engineering): Hadoop, PySpark, Kafka and Flink
+- [llm_engineering_projects](https://github.com/CMC-CaSa/llm_engineering_projects): LoRA fine-tuning, RAG and Langflow
+- [nlp_applications](https://github.com/CMC-CaSa/nlp_applications): chatbots, resume screening and sentiment analysis
+- [data_science_labs](https://github.com/CMC-CaSa/data_science_labs): statistics, data analysis and deep learning labs
