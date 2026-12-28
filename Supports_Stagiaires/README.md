@@ -2,12 +2,12 @@
 
 Des fichiers Python courts, pour passer du code de cours au code attendu en entreprise.
 Chaque fichier explique une notion avec un schéma, un exemple qui tourne, un exercice qui se
-vérifie tout seul et une question d'entretien.
+vérifie tout seul et une question d'entretien. Une carte PDF d'une page résume chaque notion.
 
 ## Comment travailler
 
-1. Lis le schéma en haut du fichier.
-2. Lance le fichier et compare le résultat avec le code.
+1. Lis la carte PDF : une page avec le schéma, l'exemple et le vocabulaire.
+2. Lance le fichier Python du même nom et compare le résultat avec le code.
 3. Complète la fonction marquée **À TOI**, puis relance : le fichier te dit si c'est réussi.
 4. Réponds à voix haute à la question d'entretien.
 
@@ -25,10 +25,10 @@ Les 20 supports sont répartis dans les dépôts de l'organisation. Suis les num
 
 | N° | Thème | Notion | Où |
 |---|---|---|---|
-| 001 | Bases pro | Fonctions, types, chemins, `main()` | [`support_stagiaire_001_du_notebook_au_script.py`](support_stagiaire_001_du_notebook_au_script.py) |
-| 002 | Bases pro | Exceptions, nouvelles tentatives, logs | [`support_stagiaire_002_erreurs_et_logs.py`](support_stagiaire_002_erreurs_et_logs.py) |
-| 003 | Bases pro | Tests, pytest, TDD | [`support_stagiaire_003_tests.py`](support_stagiaire_003_tests.py) |
-| 004 | Bases pro | Git, secrets, données personnelles | [`support_stagiaire_004_avant_de_publier.py`](support_stagiaire_004_avant_de_publier.py) |
+| 001 | Bases pro | Fonctions, types, chemins, `main()` | [Carte PDF](support_stagiaire_001_du_notebook_au_script.pdf) et [exercice Python](support_stagiaire_001_du_notebook_au_script.py) |
+| 002 | Bases pro | Exceptions, nouvelles tentatives, logs | [Carte PDF](support_stagiaire_002_erreurs_et_logs.pdf) et [exercice Python](support_stagiaire_002_erreurs_et_logs.py) |
+| 003 | Bases pro | Tests, pytest, TDD | [Carte PDF](support_stagiaire_003_tests.pdf) et [exercice Python](support_stagiaire_003_tests.py) |
+| 004 | Bases pro | Git, secrets, données personnelles | [Carte PDF](support_stagiaire_004_avant_de_publier.pdf) et [exercice Python](support_stagiaire_004_avant_de_publier.py) |
 | 005 | Data et ML | Nettoyer avec pandas | [IA_Grps](https://github.com/CMC-CaSa/IA_Grps) |
 | 006 | Data et ML | Pipeline, fuite de données | [IA_Grps](https://github.com/CMC-CaSa/IA_Grps) |
 | 007 | Data et ML | Précision, rappel, seuil, coût | [IA_Grps](https://github.com/CMC-CaSa/IA_Grps) |
