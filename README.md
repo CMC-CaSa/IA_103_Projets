@@ -1,4 +1,6 @@
-# IA_103_Projets
+# Mathematics for Data Science
+
+Linear algebra, statistics and Python for data science: progressive exercises, tested solutions, and hypothesis-testing projects by AI trainees at CMC Casablanca-Settat. Explanatory PDF cards (in French) are in [`Supports_Stagiaires/`](Supports_Stagiaires/).
 
 Ce repository est dédié au dépôt, à l’organisation et au suivi des livrables réalisés dans le cadre des modules M104 et M108, liés aux domaines de la Data Analyse, de l’Intelligence Artificielle et du Traitement des Données.
 
@@ -24,7 +26,7 @@ tracking.
 ## 📁 Structure
 
 ```
-IA_103_Projets/
+mathematics_for_data_science/
 ├── README.md  ROADMAP.md  PROGRESS.md  PROBLEM_TRACKER.md  AUDIT.md
 ├── requirements.txt
 ├── Projets_M104/            course projects: hypothesis testing (9 teams) + lecture decks
@@ -63,3 +65,10 @@ python -m pytest tests/ -q          # runs every reference solution + link check
 ```
 
 The solutions need only **NumPy** and **Pandas** (SciPy is used for optional cross-checks).
+
+## Related repositories
+
+- [big_data_engineering](https://github.com/CMC-CaSa/big_data_engineering): Hadoop, PySpark, Kafka and Flink
+- [llm_engineering_projects](https://github.com/CMC-CaSa/llm_engineering_projects): LoRA fine-tuning, RAG and Langflow
+- [nlp_applications](https://github.com/CMC-CaSa/nlp_applications): chatbots, resume screening and sentiment analysis
+- [data_science_labs](https://github.com/CMC-CaSa/data_science_labs): statistics, data analysis and deep learning labs
