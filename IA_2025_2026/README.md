@@ -1,4 +1,6 @@
-# Mathematics for Data Science
+# Mathematics for Data Science, 2025/2026
+
+[← Repository home](../README.md)
 
 Linear algebra, statistics and Python for data science: progressive exercises, tested solutions, and hypothesis-testing projects by AI trainees at CMC Casablanca-Settat. Explanatory PDF cards (in French) are in [`Supports_Stagiaires/`](Supports_Stagiaires/).
 
@@ -26,7 +28,7 @@ tracking.
 ## 📁 Structure
 
 ```
-mathematics_for_data_science/
+IA_2025_2026/
 ├── README.md  ROADMAP.md  PROGRESS.md  PROBLEM_TRACKER.md  AUDIT.md
 ├── requirements.txt
 ├── Projets_M104/            course projects: hypothesis testing (9 teams) + lecture decks
@@ -58,6 +60,8 @@ mathematics_for_data_science/
 
 ## ⚙️ Setup
 
+Run these commands, and the ones above, from the `IA_2025_2026/` folder.
+
 ```bash
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -65,10 +69,3 @@ python -m pytest tests/ -q          # runs every reference solution + link check
 ```
 
 The solutions need only **NumPy** and **Pandas** (SciPy is used for optional cross-checks).
-
-## Related repositories
-
-- [big_data_engineering](https://github.com/CMC-CaSa/big_data_engineering): Hadoop, PySpark, Kafka and Flink
-- [llm_engineering_projects](https://github.com/CMC-CaSa/llm_engineering_projects): LoRA fine-tuning, RAG and Langflow
-- [nlp_applications](https://github.com/CMC-CaSa/nlp_applications): chatbots, resume screening and sentiment analysis
-- [data_science_labs](https://github.com/CMC-CaSa/data_science_labs): statistics, data analysis and deep learning labs
