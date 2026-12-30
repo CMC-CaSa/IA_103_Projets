@@ -2,7 +2,7 @@
 
 Linear algebra, statistics and Python for data science: progressive exercises, tested solutions, and hypothesis-testing projects by AI trainees at CMC Casablanca-Settat.
 
-The 2025/2026 work is in [`IA_2025_2026/`](IA_2025_2026/).
+The 2025/2026 work is in [`IA_2025_2026/`](IA_2025_2026/). New work for 2026/2027 goes in [`IA_2026_2027/`](IA_2026_2027/).
 
 ## Highlights
 
