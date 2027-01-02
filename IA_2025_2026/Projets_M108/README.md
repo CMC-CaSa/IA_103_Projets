@@ -4,9 +4,9 @@
 
 | File | Content |
 |---|---|
-| [`Travaux pratiques M108 - nouveau progr.pdf`](Travaux%20pratiques%20M108%20-%20nouveau%20progr.pdf) | Official TP booklet: neural networks (MLP), regularisation, CNN, RNN/LSTM/GRU |
-| [`Résumé théorique M108 - nouveau progr.pptx`](R%C3%A9sum%C3%A9%20th%C3%A9orique%20M108%20-%20nouveau%20progr.pptx) | Theory summary |
 | [`Regularisation_FR (1).ipynb`](Regularisation_FR%20%281%29.ipynb) | TP *Activité 2*: L1 / L2 / Dropout regularisation with Keras (make_moons) + "To Do" |
+
+The official OFPPT booklet and theory summary were removed: they are marked "Tout droit réservé - OFPPT". Trainees can ask the trainer for them.
 
 Requires TensorFlow (`pip install tensorflow`) — see the root [`requirements.txt`](../requirements.txt).
 

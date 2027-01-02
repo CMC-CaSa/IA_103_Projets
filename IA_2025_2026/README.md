@@ -32,7 +32,7 @@ IA_2025_2026/
 ├── README.md  ROADMAP.md  PROGRESS.md  PROBLEM_TRACKER.md  AUDIT.md
 ├── requirements.txt
 ├── Projets_M104/            course projects: hypothesis testing (9 teams) + lecture decks
-├── Projets_M108/            course material: deep learning (TP booklet, notebook)
+├── Projets_M108/            course material: deep learning (notebook)
 ├── Mathematics/
 │   ├── Linear_Algebra/
 │   │   ├── Vectors/         CONCEPTS.md · Exercises/ V01–V08 · Solutions/
